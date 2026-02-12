@@ -1,6 +1,7 @@
 # quotientai
 
 [![npm version](https://img.shields.io/npm/v/quotientai)](https://www.npmjs.com/package/quotientai)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fquotient-ai%2Fquotient-typescript.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fquotient-ai%2Fquotient-typescript?ref=badge_shield)
 
 ## Overview
 
@@ -48,3 +49,7 @@ const detectionResults = await quotientLogger.pollForDetections(logId);
 ## Docs
 
 For comprehensive documentation, please visit our [docs](https://docs.quotientai.co).
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fquotient-ai%2Fquotient-typescript.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fquotient-ai%2Fquotient-typescript?ref=badge_large)
